@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Level Up: Kaden's Video Game Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="scratch.css">
+    <!-- Tableau Embedding API -->
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+
+    <div class="top-nav" id="top">
+        <a href="index.html">&larr; Professional Home</a>
+        <a href="about.html">Résumé</a>
+        <a href="snake.html">Play Neon Snake</a>
+    </div>
+
+    <div class="hero">
+        <img src="images/controller.svg" alt="Illustration of a game controller">
+        <h1>Level Up</h1>
+        <p class="tagline">Why I love video games, from Pong to Fortnite.</p>
+    </div>
+
+    <div class="wrapper">
+
+        <!-- On-page anchors -->
+        <div class="card toc">
+            <h2>Jump To</h2>
+            <ul>
+                <li><a href="#favorites">My Favorite Games</a></li>
+                <li><a href="#history">A Quick History</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#data">Sales Data</a></li>
+                <li><a href="#app">Play My Game</a></li>
+            </ul>
+        </div>
+
+        <!-- Ordered list with nested unordered lists -->
+        <div class="card" id="favorites">
+            <div class="split">
+                <img src="images/trophy.svg" alt="Pixel-art gold trophy">
+                <div>
+                    <h2>My Favorite Games</h2>
+                    <p>These are the games I keep coming back to, ranked:</p>
+                </div>
+            </div>
+            <ol class="ranked">
+                <li>Fortnite
+                    <ul>
+                        <li>Developer: Epic Games (Battle Royale launched in 2017)</li>
+                        <li>Why I love it: building, constant updates, and playing with friends</li>
+                    </ul>
+                </li>
+                <li>Minecraft
+                    <ul>
+                        <li>Developer: Mojang Studios (full release in 2011)</li>
+                        <li>Why I love it: you can build literally anything</li>
+                    </ul>
+                </li>
+                <li>Rocket League
+                    <ul>
+                        <li>Developer: Psyonix (released in 2015)</li>
+                        <li>Why I love it: soccer with rocket-powered cars, need I say more?</li>
+                    </ul>
+                </li>
+                <li>Mario Kart 8 Deluxe
+                    <ul>
+                        <li>Developer: Nintendo (released in 2017)</li>
+                        <li>Why I love it: the best couch-multiplayer game ever made</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+
+        <div class="card" id="history">
+            <h2>A Quick History</h2>
+            <div class="timeline">
+                <p><span class="year">1958</span> &ndash; <em>Tennis for Two</em> runs on an oscilloscope, one of the first video games.</p>
+                <p><span class="year">1972</span> &ndash; Atari releases <em>Pong</em> and arcades take off.</p>
+                <p><span class="year">1980</span> &ndash; <em>Pac-Man</em> becomes a pop-culture icon.</p>
+                <p><span class="year">1985</span> &ndash; The Nintendo Entertainment System launches in North America.</p>
+                <p><span class="year">2000</span> &ndash; The PlayStation 2 arrives and becomes the best-selling console ever.</p>
+                <p><span class="year">2017</span> &ndash; <em>Fortnite Battle Royale</em> launches free-to-play.</p>
+            </div>
+            <p><a href="#top">Back to top &uarr;</a></p>
+        </div>
+
+        <!-- Embedded YouTube video -->
+        <div class="card" id="video">
+            <h2>Watch: The History of Video Games</h2>
+            <div class="video-frame">
+                <iframe src="https://www.youtube.com/embed/ISxdVwPpQfY"
+                        title="The History of Video Games: From 1947 to 2022"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <!-- Live, interactive Tableau visualization -->
+        <div class="card" id="data">
+            <h2>Video Game Sales Data</h2>
+            <p>This interactive Tableau dashboard breaks down global video game sales. Hover and click to explore.</p>
+            <div class="tableau-frame">
+                <tableau-viz id="tableauViz"
+                             src="https://public.tableau.com/views/capstone_videogamesales/SalesDash"
+                             width="100%" height="650"
+                             toolbar="bottom" hide-tabs>
+                </tableau-viz>
+            </div>
+            <p class="note">Dashboard by Justin Chia on
+                <a href="https://public.tableau.com/app/profile/justin.chia/viz/capstone_videogamesales/SalesDash" target="_blank" rel="noopener">Tableau Public</a>.
+            </p>
+        </div>
+
+        <!-- Link to the AI-built web app -->
+        <div class="card" id="app">
+            <h2>Play My Game</h2>
+            <p>I built <strong>Neon Snake</strong> with help from AI: classic Snake with power-ups,
+               levels that speed up, and a high score that saves in your browser.</p>
+            <a class="play-button" href="snake.html">&#9654; Play Neon Snake</a>
+            <p><a href="#top">Back to top &uarr;</a></p>
+        </div>
+
+    </div>
+
+    <footer>
+        Made from scratch by Kaden Herdman &middot; <a href="index.html">Back to my professional site</a>
+    </footer>
+
+</body>
+</html>

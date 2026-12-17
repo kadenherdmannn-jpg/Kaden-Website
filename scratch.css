@@ -1,0 +1,208 @@
+/* scratch.css - hand-written stylesheet for scratch.html (no Bootstrap) */
+
+/* Page background and default font */
+body {
+    margin: 0;
+    background-color: #12142e;          /* custom background color */
+    color: #e8ecff;                     /* font color */
+    font-family: "Segoe UI", Tahoma, Verdana, sans-serif;   /* font family */
+    line-height: 1.6;
+}
+
+/* Headings use a pixel-style font */
+h1, h2 {
+    font-family: "Press Start 2P", "Courier New", monospace;
+    color: #39ff88;
+    line-height: 1.4;
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin: 0 0 0.5rem;
+}
+
+h2 {
+    font-size: 1.05rem;
+    margin-top: 0;
+}
+
+h3 {
+    color: #ffd34f;
+    margin-bottom: 0.3rem;
+}
+
+a {
+    color: #4fc3ff;
+}
+
+a:hover {
+    color: #39ff88;
+}
+
+/* Top navigation bar */
+.top-nav {
+    background-color: #0b0c1f;
+    border-bottom: 3px solid #39ff88;
+    padding: 0.8rem 1.5rem;
+    text-align: center;
+}
+
+.top-nav a {
+    margin: 0 0.8rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Header block */
+.hero {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 1rem;
+    text-align: center;
+}
+
+.hero img {
+    width: 260px;
+    max-width: 80%;
+    height: auto;
+}
+
+.tagline {
+    color: #b8c0f0;
+    font-size: 1.15rem;
+}
+
+/* Centered content column */
+.wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1.5rem 2rem;
+}
+
+/* Card blocks for each section */
+.card {
+    background-color: #1d2050;
+    border: 2px solid #2f3480;
+    border-radius: 12px;
+    padding: 1.5rem 1.8rem;
+    margin-bottom: 1.8rem;
+}
+
+/* Table of contents with on-page anchors */
+.toc ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.toc a {
+    display: inline-block;
+    background-color: #2f3480;
+    padding: 0.35rem 0.9rem;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+/* Ranked list with nested details */
+.ranked > li {
+    margin-bottom: 1rem;
+    font-weight: bold;
+    color: #ffd34f;
+}
+
+.ranked ul {
+    font-weight: normal;
+    color: #e8ecff;
+    margin-top: 0.3rem;
+}
+
+/* Side-by-side image + text */
+.split {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.split img {
+    width: 120px;
+    height: 120px;
+    image-rendering: pixelated;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+/* Responsive 16:9 video and chart frames */
+.video-frame {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+}
+
+.video-frame iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 8px;
+}
+
+.tableau-frame {
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.note {
+    color: #b8c0f0;
+    font-size: 0.9rem;
+}
+
+/* Timeline */
+.timeline {
+    border-left: 3px solid #39ff88;
+    padding-left: 1.2rem;
+    margin: 0;
+}
+
+.timeline p {
+    margin: 0 0 0.8rem;
+}
+
+.year {
+    color: #39ff88;
+    font-weight: bold;
+}
+
+/* Call-to-action button for the app */
+.play-button {
+    display: inline-block;
+    background-color: #39ff88;
+    color: #0b0c1f;
+    font-family: "Press Start 2P", "Courier New", monospace;
+    font-size: 0.85rem;
+    padding: 0.9rem 1.4rem;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 0.5rem;
+}
+
+.play-button:hover {
+    background-color: #ffd34f;
+    color: #0b0c1f;
+}
+
+footer {
+    text-align: center;
+    color: #b8c0f0;
+    padding: 1.5rem;
+    border-top: 1px solid #2f3480;
+}
+
+@media (max-width: 600px) {
+    h1 { font-size: 1.2rem; }
+    .split { flex-direction: column; text-align: center; }
+}
